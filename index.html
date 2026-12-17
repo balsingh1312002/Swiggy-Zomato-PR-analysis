@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Swiggy vs Zomato: Public Sentiment Analysis | Balsingh H</title>
+<meta name="description" content="PR research portfolio project comparing public sentiment toward Swiggy and Zomato. All figures are simulated for illustration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Swiggy vs Zomato: what the public says about food delivery</h1>
+<p class="lede">A sentiment and share-of-voice analysis of <span class="ph">480</span> public mentions from <span class="ph">1 Nov 2026</span> to <span class="ph">30 Nov 2026</span>, with PR recommendations for Swiggy.</p>
+<p class="by">Balsingh H · PR research portfolio · Nagercoil, Tamil Nadu</p>
+
+<p class="note"><b>Illustrative project.</b> All figures on this page are simulated to demonstrate the analysis method and report format. They are not based on real collected mentions.</p>
+
+<section class="compare" aria-label="Sentiment split by brand">
+  <div class="row"><b class="swig">Swiggy</b>
+    <div class="bar"><span class="pos" style="width:42%">42%</span><span class="neu" style="width:23%">23%</span><span class="neg" style="width:35%">35%</span></div></div>
+  <div class="row"><b class="zom">Zomato</b>
+    <div class="bar"><span class="pos" style="width:46%">46%</span><span class="neu" style="width:24%">24%</span><span class="neg" style="width:30%">30%</span></div></div>
+  <div class="legend"><span><i class="pos"></i>Positive</span><span><i class="neu"></i>Neutral</span><span><i class="neg"></i>Negative</span></div>
+</section>
+
+<h2>The question</h2>
+<p>How do people in India talk about Swiggy compared with Zomato, which themes drive their praise and complaints, and what should Swiggy’s PR team do about it?</p>
+
+<h2>Method</h2>
+<ul>
+  <li><b>Sources:</b> Google News, Reddit, YouTube comments and Play Store reviews (public posts only).</li>
+  <li><b>Sample:</b> <span class="ph">480</span> mentions after removing duplicates and spam (<span class="ph">236</span> Swiggy, <span class="ph">244</span> Zomato).</li>
+  <li><b>Scoring:</b> VADER sentiment (−1 to +1), labelled positive, neutral or negative.</li>
+  <li><b>Themes:</b> delivery fees, delivery time, food quality, customer support, offers, delivery partners.</li>
+  <li><b>Validation:</b> Check 50 random rows by hand against VADER’s labels (simulated result: 44 of 50, or 88%).</li>
+</ul>
+
+<h2>Key findings</h2>
+<div class="finding s"><h3>Finding 1: <span class="ph">Fee changes trigger a negative spike</span></h3>
+<p>Swiggy’s negative sentiment rose <span class="ph">18%</span> in the week after <span class="ph">a platform fee increase</span>, while Zomato stayed flat.</p></div>
+<div class="finding z"><h3>Finding 2: <span class="ph">Zomato leads on volume, Swiggy on offers</span></h3>
+<p>Zomato had <span class="ph">51%</span> of all mentions and a higher positive share (46% vs 42%). Swiggy scored better on <span class="ph">offers and delivery partners</span>.</p></div>
+<div class="finding"><h3>Finding 3: <span class="ph">Fees and support drive the complaints</span></h3>
+<p>Delivery fees and customer support caused <span class="ph">58%</span> of negative mentions across both brands.</p></div>
+
+<h2>Average sentiment by theme</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Theme</th><th class="swig">Swiggy</th><th class="zom">Zomato</th></tr></thead>
+<tbody>
+<tr><td>Delivery fees</td><td><span class="ph">-0.31</span></td><td><span class="ph">-0.22</span></td></tr>
+<tr><td>Delivery time</td><td><span class="ph">-0.12</span></td><td><span class="ph">-0.05</span></td></tr>
+<tr><td>Food quality</td><td><span class="ph">0.18</span></td><td><span class="ph">0.21</span></td></tr>
+<tr><td>Customer support</td><td><span class="ph">-0.27</span></td><td><span class="ph">-0.19</span></td></tr>
+<tr><td>Offers</td><td><span class="ph">0.34</span></td><td><span class="ph">0.29</span></td></tr>
+<tr><td>Delivery partners</td><td><span class="ph">0.12</span></td><td><span class="ph">0.04</span></td></tr>
+</tbody></table></div>
+
+<h2>Recommendations for Swiggy’s PR team</h2>
+<ul>
+  <li><b>Explain fee changes early.</b> Negative mentions jumped 18% in the week after the last fee increase. A clear explanation of what the fee covers could soften that reaction.</li>
+  <li><b>Respond publicly on customer support.</b> Swiggy scores -0.27 here against Zomato’s -0.19, and refund complaints are the most repeated issue.</li>
+  <li><b>Amplify what works.</b> Offers (0.34 vs 0.29) and delivery partners (0.12 vs 0.04) score higher than Zomato, so make them part of the story.</li>
+</ul>
+
+<h2>Limits of this study</h2>
+<ul>
+  <li>VADER reads English best, so Tamil and Hinglish comments were excluded or labelled by hand.</li>
+  <li>Public posts over a short period are not a representative survey of all customers.</li>
+  <li>Keyword theme tagging can miss context, so I reviewed a sample manually.</li>
+</ul>
+
+<h2>Tools</h2>
+<ul class="tools"><li>Python</li><li>pandas</li><li>VADER</li><li>Google Alerts</li><li>Google Sheets</li><li>Power BI / Tableau Public</li></ul>
+
+<footer>
+<p><b>Balsingh H</b><br>BE Computer Science · aspiring PR research analyst<br>
+Email: <a href="mailto:balsingh1312002@gmail.com">balsingh1312002@gmail.com</a><br>
+Analysis script: sentiment_analysis.py (Python, pandas, VADER)</p>
+</footer>
+</main>
+</body>
+</html>
